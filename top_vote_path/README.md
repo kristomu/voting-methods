@@ -5,7 +5,7 @@ that elects from the [resistant set](https://electowiki.org/wiki/Resistant_set) 
 
 As far as I know, no other method passes both of these criteria.
 
-The implementation is somewhat terse in how the method itself works and why it works. I may add something more formal later, but this [Election-Methods mailing list post](http://lists.electorama.com/pipermail/election-methods-electorama.com//2025-August/007033.html) gives the general reasoning.
+The implementation is somewhat terse in how the method itself works and why it works. I may add something more formal later, but this [Election-Methods mailing list post](http://lists.electorama.com/pipermail/election-methods-electorama.com//2025-August/007033.html) gives the general reasoning, and the [Top Vote Path proof note](https://munsterhjelm.no/km/voting/tvp/tvp_proof_note.pdf) provides additional mathematical context.
 
 ## Resistance to coalitional manipulability
 

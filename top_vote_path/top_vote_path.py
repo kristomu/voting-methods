@@ -11,11 +11,12 @@
 # If a ballot equal-ranks every candidate in a subelection, it should
 # be considered exhausted and thus ignored.
 
-# Truncation should work, but the resulting method fails Plurality.
+# Truncation should work, but the resulting method fails the Plurality
+# criterion.
 
 # The method should be monotone, as should Condorcet//TVP and Smith,TVP.
-# (I haven't proven the Smith case but I haven't found a counterexample
-# either.)
+# For more information, see the proof note at
+# https://munsterhjelm.no/km/voting/tvp/tvp_proof_note.pdf.
 
 import numpy as np
 
