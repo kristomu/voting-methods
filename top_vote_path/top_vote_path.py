@@ -83,7 +83,7 @@ def recurse_path(non_leaves, leaf, subelections, first_prefs,
 
 		# The subelection must contain the last non-leaf and
 		# the leaf to say anything about whether the last
-		# non-leaf indirectly disqualifies the laf. If the
+		# non-leaf indirectly disqualifies the leaf. If the
 		# subelection doesn't contain them, skip it.
 		if not subelection[leaf] or not subelection[non_leaves[-1]]:
 			continue
